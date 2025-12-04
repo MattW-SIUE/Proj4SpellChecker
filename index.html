@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spell Checker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        label {
+            font-weight: bold;
+        }
+        #container {
+            width: 350px;
+        }
+        #wordInput {
+            width: 150px;
+            padding: 5px;
+        }
+        #checkBtn {
+            padding: 6px 12px;
+            margin-left: 10px;
+        }
+        #results {
+            width: 200px;
+            height: 200px;
+            border: 1px solid black;
+            padding: 5px;
+            overflow-y: scroll;
+            margin-top: 10px;
+            white-space: pre-line;
+        }
+    </style>
+</head>
+<body>
+
+<div id="container">
+    <h1>Spell Checker</h1>
+
+    <label>Enter Word:</label><br>
+    <input type="text" id="wordInput">
+    <button id="checkBtn">check</button>
+
+    <p><b>Suggestions:</b></p>
+    <div id="results"></div>
+</div>
+
+<script src="spellchecker.js"></script>
+
+</body>
+</html>
